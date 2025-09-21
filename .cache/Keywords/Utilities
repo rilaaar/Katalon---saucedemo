@@ -1,0 +1,21 @@
+{
+  "keywordFileContentHash": "C3F159075E924802321A86B507580BBE",
+  "keywordClasses": [
+    {
+      "name": "Utilities",
+      "keywordMethods": [
+        {
+          "name": "randomUsername",
+          "parameters": [],
+          "javadoc": ""
+        },
+        {
+          "name": "randomPassword",
+          "parameters": [],
+          "javadoc": ""
+        }
+      ]
+    }
+  ],
+  "javadocParsed": true
+}

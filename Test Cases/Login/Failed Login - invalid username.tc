@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Failed Login - invalid username</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>cf3e15d8-8cef-49ca-8473-db133204aa95</testCaseGuid>
+</TestCaseEntity>
